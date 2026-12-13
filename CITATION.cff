@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use qb-spatial-pipe or QingBlue Spatial-IR v1.0 in your research or engineering systems, please cite it as below."
+title: "qb-spatial-pipe: Zero-Dependency Rust Spatial-IR v1.0 Mesh Verifier, Flush-Tolerant Collision Linter, and Zero-GPU 4-View SSAO-Lite Software Rasterizer"
+authors:
+  - name: "天青色 (QingBlue Open-Source AI Research Lab)"
+    website: "https://qing.blue"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: "Apache-2.0"
+repository-code: "https://github.com/qingblue-ai/qb-spatial-pipe"
+url: "https://qing.blue/models/qb-spatial-pipe/"
+keywords:
+  - spatial-ir
+  - gbnf
+  - constrained-decoding
+  - manifold-mesh
+  - software-rasterizer
+  - ssao
+  - rust-ffi

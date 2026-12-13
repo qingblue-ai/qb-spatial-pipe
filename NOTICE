@@ -1,0 +1,21 @@
+Apache-2.0 Clean-Room Attribution Notice
+qb-spatial-pipe — QingBlue Spatial-IR v1.0 Microkernel & Zero-GPU 4-View SSAO Rasterizer
+Copyright 2026 天青色 (QingBlue · qingblue-ai · https://qing.blue)
+
+This product is clean-room authored from scratch under the Apache License, Version 2.0,
+with zero external crate dependencies (pure Rust `std` only).
+
+Conceptual geometric invariants and verification contracts reference the following
+permissive open-source projects (no source code copied; clean-room implementation):
+
+1. elalish/manifold (SPDX: Apache-2.0, https://github.com/elalish/manifold)
+   - Watertight directed half-edge manifoldness parity and per-triangle `originalID`
+     part provenance tracking across constructive solid operations.
+
+2. KittyCAD/ezpz (SPDX: MIT, https://github.com/KittyCAD/ezpz)
+   - Flush-tolerant contact clearance (`allow_touch_eps`) and pairwise volumetric
+     collision verification semantics.
+
+3. arris-labs/arris (SPDX: MIT OR Apache-2.0, https://github.com/arris-labs/arris)
+   - Deterministic cross-platform solid mesh inspection and headless visual regression
+     blueprint generation without GPU/WebGL driver dependencies.
