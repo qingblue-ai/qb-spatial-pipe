@@ -1,0 +1,33 @@
+# QingBlue Spatial-IR v1.0 Constrained Grammar (< 80 lines, Apache-2.0)
+root ::= skip-directive | spatial-block | spatial-tx-block
+skip-directive ::= "@skip_spatial"
+spatial-block ::= "@spatial " ident " unit=" unit "\n" stmt-list "@end " ident
+spatial-tx-block ::= "@spatial_tx " ident " base=" hash16 "\n" tx-stmt-list "@end_tx"
+unit ::= "mm" | "m"
+stmt-list ::= stmt ("\n" stmt)* "\n"
+stmt ::= defparam-stmt | part-stmt | contact-stmt | bool-stmt | section-stmt | orbit-stmt
+defparam-stmt ::= "defparam" (" " ident "=" number)+ (" min=" number " max=" number)? (" unit=" ident)?
+part-stmt ::= "part " ident " " prim-kind " size=" vec3 " at=" vec3 part-opts
+prim-kind ::= "box" | "cyl" | "sphere" | "arch" | "gear" | "extrude"
+part-opts ::= (" mat=" mat-slot)? (" tag=" ident)? (" teeth=" int)? (" wall=" number)? (" why=" uri)?
+mat-slot ::= "celadon_primary" | "celadon_glass" | "slate_frame" | "mineral_surface" | "focus_highlight" | "warm_companion"
+contact-stmt ::= "contact " ident "." face " " ident "." face (" gap=" number)?
+face ::= "top" | "bottom" | "left" | "right" | "front" | "back" | "center_xy"
+bool-stmt ::= "bool " ident " " bool-op " " ident (" " ident)? (" mat=" mat-slot)? (" why=" uri)?
+bool-op ::= "diff" | "union"
+section-stmt ::= "section axis=" axis " offset=" number
+axis ::= "x" | "y" | "z"
+orbit-stmt ::= "orbit beat=" beat-idx " yaw=" number " pitch=" number " zoom=" number (" focus=" ident)?
+beat-idx ::= "1" | "2" | "3" | "4"
+tx-stmt-list ::= tx-stmt ("\n" tx-stmt)* "\n"
+tx-stmt ::= setparam-tx | extrude-tx | cut-tx | section-stmt | part-stmt
+setparam-tx ::= "setparam " ident "=" number
+extrude-tx ::= "extrude_part " selector " delta=" vec3
+cut-tx ::= "cut_part " selector " " ("box" | "cyl") " size=" vec3 " at=" vec3
+selector ::= "@latest" | "@topmost" | "@tag:" ident | ident
+vec3 ::= "(" number "," number "," number ")"
+ident ::= [a-zA-Z_][a-zA-Z0-9_-]*
+hash16 ::= [0-9a-f]+
+uri ::= [a-zA-Z0-9_:/.-]+
+int ::= [0-9]+
+number ::= "-"? [0-9]+ ("." [0-9]+)? ("mm" | "cm" | "m" | "deg")?
