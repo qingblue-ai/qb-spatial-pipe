@@ -266,7 +266,7 @@ pub unsafe extern "C" fn qb_spatial_render_quad_depth_ssao(
     }
     let w = width as usize;
     let h = height as usize;
-    if w < 64 || h < 64 || w > 2048 || h > 2048 || num_verts == 0 || num_tris == 0 {
+    if w < 64 || h < 64 || w > 2048 || h > 2048 || num_verts == 0 || num_tris == 0 || num_verts > 262_144 || num_tris > 524_288 {
         return -2;
     }
     let v_slice = slice::from_raw_parts(verts, num_verts * 3);
