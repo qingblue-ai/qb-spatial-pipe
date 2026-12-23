@@ -2,31 +2,22 @@
 tasks:
 - text-generation
 license: Apache License 2.0
-language:
-- zh
-- en
-tags:
-- spatial-ir
-- rust
-- gbnf
-- cad
-- software-rasterizer
-- ssao
-- agent
+language: [zh, en]
+tags: [spatial-ir, rust, gbnf, cad, software-rasterizer, ssao, agent]
 ---
 
-# qb-spatial-pipe (v1.2 · 内置一键出图 CLI 旗舰版)
+# qb-spatial-pipe (v1.3.0 · 内置一键出图 CLI 旗舰版)
 ### 零外部依赖纯 Rust 三维流形微内核 · 33 行 `Spatial-IR` 受限解码语法 · 零 GPU 四视图 `SSAO-Lite` 工程蓝图软光栅引擎
 
-**出品：天青色 (QingBlue · [@qingblue-ai](https://github.com/qingblue-ai) · [https://qing.blue](https://qing.blue))** · **Apache-2.0**
+**出品：QingBlue ([@qingblue-ai](https://github.com/qingblue-ai) · [https://qing.blue](https://qing.blue))** · **Apache-2.0**
 
-[**ModelScope 官方仓 →**](https://modelscope.cn/models/qingblue-ai/qb-spatial-pipe) · [**GitHub 源码仓 →**](https://github.com/qingblue-ai/qb-spatial-pipe) · [**Hugging Face 仓 →**](https://huggingface.co/qingblue/qb-spatial-pipe) · [**512K 旗舰大模型 `Qwen4-35B-A3B-ZeroSpine-512K` →**](https://modelscope.cn/models/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-512K) · [**English (`README_EN.md`) →**](./README_EN.md)
+[**ModelScope 官方仓 →**](https://modelscope.cn/models/qingblue-ai/qb-spatial-pipe) · [**GitHub 源码仓 →**](https://github.com/qingblue-ai/qb-spatial-pipe) · [**Hugging Face 仓 →**](https://huggingface.co/qingblue-ai/qb-spatial-pipe) · [**512K 旗舰大模型 `Qwen4-35B-A3B-ZeroSpine-512K` →**](https://modelscope.cn/models/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-512K) · [**空间微内核六段式单行本 (`docs/zh/INDEX.md`) →**](./docs/zh/INDEX.md) · [**1+14 官网技术专栏 →**](https://qing.blue/blog/monographs/) · [**English (`README_EN.md`) →**](./README_EN.md)
 
 ![QingBlue qb-spatial-pipe Architecture](./assets/spatial-ir-architecture.svg)
 
 ## 一、 横向方案实力对比（为什么大模型空间建模需要 `qb-spatial-pipe`？）
 
-| 对比维度 | **`qb-spatial-pipe`（天青色 v1.2）** | 自由生成 OpenSCAD / Three.js | 传统重型 C++ CAD 内核 (OCCT 等) | 浏览器无头 WebGL 截图 |
+| 对比维度 | **`qb-spatial-pipe`（QingBlue v1.3.0）** | 自由生成 OpenSCAD / Three.js | 传统重型 C++ CAD 内核 (OCCT 等) | 浏览器无头 WebGL 截图 |
 | :--- | :---: | :---: | :---: | :---: |
 | **第三方依赖与构建耗时** | **`0` 外部 crate，单文件 `rustc` 1 秒编完** | 需 Node/浏览器或重型 GUI | 数十 MB 依赖链、编译数十分钟 | 需 Chromium + GPU 驱动 |
 | **语法合法性与破面控制** | **33 行 `spatial_ir.gbnf` 受限解码 + 有向半边水密体检** | 括号失配与非流形破面频发 | 无大模型受限采样语法层 | 无几何拓扑校验 |

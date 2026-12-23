@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """qb_spatial_cli.py — 1-Command Zero-GPU 3D Manifold Linter & 4-View SSAO-Lite Blueprint CLI.
 
-By 天青色 (QingBlue · @qingblue-ai · https://qing.blue) · SPDX-License-Identifier: Apache-2.0
+By QingBlue (@qingblue-ai · https://qing.blue) · SPDX-License-Identifier: Apache-2.0
 """
 
 from __future__ import annotations

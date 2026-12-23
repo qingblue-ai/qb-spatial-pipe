@@ -1,8 +1,16 @@
-# qb-spatial-pipe · QingBlue Spatial-IR v1.0 Microkernel & Zero-GPU 4-View SSAO Rasterizer
+---
+tasks:
+- text-generation
+license: Apache License 2.0
+language: [en, zh]
+tags: [spatial-ir, rust, gbnf, cad, software-rasterizer, ssao, agent, qingblue]
+---
 
-> **Official Release by 天青色 (QingBlue · [`qingblue-ai`](https://www.modelscope.cn/organization/qingblue-ai))**: Zero-dependency pure-Rust (`<350 KB` compiled `cdylib`) watertight manifold mesh verifier, flush-tolerant volumetric collision linter, zero-GPU 4-view branchless SSAO-lite software rasterizer, and 33-line constrained decoding grammar (`Spatial-IR v1.0`). ([中文旗舰文档 `README.md`](./README.md) · [Official Portal](https://qing.blue/models/qb-spatial-pipe/))
+# qb-spatial-pipe (v1.3.0 · QingBlue Spatial-IR v1.0 Microkernel) & Zero-GPU 4-View SSAO Rasterizer
 
-[**ModelScope Official Repo →**](https://modelscope.cn/models/qingblue-ai/qb-spatial-pipe) · [**GitHub Repository →**](https://github.com/qingblue-ai/qb-spatial-pipe) · [**Hugging Face Mirror →**](https://huggingface.co/qingblue/qb-spatial-pipe) · [**QingBlue Lab Portal →**](https://qing.blue/models/qb-spatial-pipe/)
+> **Official Release by QingBlue ([`qingblue-ai`](https://www.modelscope.cn/organization/qingblue-ai))**: Zero-dependency pure-Rust (`<350 KB` compiled `cdylib`) watertight manifold mesh verifier, flush-tolerant volumetric collision linter, zero-GPU 4-view branchless SSAO-lite software rasterizer, and 33-line constrained decoding grammar (`Spatial-IR v1.0`). ([Chinese Edition `README_ZH.md`](./README_ZH.md) · [Official Portal](https://qing.blue/models/qb-spatial-pipe/))
+
+[**ModelScope Official Repo →**](https://modelscope.cn/models/qingblue-ai/qb-spatial-pipe) · [**GitHub Repository →**](https://github.com/qingblue-ai/qb-spatial-pipe) · [**Hugging Face Mirror →**](https://huggingface.co/qingblue-ai/qb-spatial-pipe) · [**QingBlue Lab Portal →**](https://qing.blue/models/qb-spatial-pipe/)
 
 ![QingBlue qb-spatial-pipe Architecture](./assets/spatial-ir-architecture.svg)
 
@@ -106,4 +114,8 @@ orbit beat=1 yaw=45 pitch=35 zoom=1.15 focus=sun_gear
 
 ## 6. Clean-Room License & Attribution
 
-Authored from scratch by **天青色 (QingBlue · `qingblue-ai`)** under **Apache-2.0** with zero external dependencies. Conceptual manifold and contact invariants credit `elalish/manifold` (Apache-2.0), `KittyCAD/ezpz` (MIT), and `arris-labs/arris` (MIT OR Apache-2.0); see [`NOTICE`](./NOTICE) and [`CITATION.cff`](./CITATION.cff).
+Authored from scratch by **QingBlue (`qingblue-ai`)** under **Apache-2.0** with zero external dependencies. Conceptual manifold and contact invariants credit `elalish/manifold` (Apache-2.0), `KittyCAD/ezpz` (MIT), and `arris-labs/arris` (MIT OR Apache-2.0); see [`NOTICE`](./NOTICE) and [`CITATION.cff`](./CITATION.cff).
+
+## Six-Section Engineering Monographs
+
+- [**Bundled Spatial-IR & Clean-Room Monograph (`docs/en/INDEX.md`) ->**](./docs/en/INDEX.md) · [**Chinese Monograph (`docs/zh/INDEX.md`) ->**](./docs/zh/INDEX.md) · [**Full 1+14 Web Monograph Suite ->**](https://qing.blue/blog/monographs/)

@@ -17,7 +17,7 @@
   <rect x="28" y="24" width="1024" height="4" rx="2" fill="url(#celadonAccent)"/>
 
   <text x="36" y="62" fill="#f0f9ff" font-family="system-ui,-apple-system,sans-serif" font-size="22" font-weight="600">
-    天青色 QingBlue · qb-spatial-pipe (Spatial-IR v1.0 Microkernel Pipeline)
+    QingBlue · qb-spatial-pipe (Spatial-IR v1.0 Microkernel Pipeline)
   </text>
   <text x="36" y="88" fill="#94a3b8" font-family="system-ui,-apple-system,sans-serif" font-size="14">
     Zero-Dependency Pure-Rust (&lt;350 KB cdylib) · 33-Line Constrained GBNF · Deterministic C-ABI · Zero-GPU 4-View SSAO-Lite Blueprints
@@ -90,6 +90,6 @@
   </g>
 
   <text x="36" y="392" fill="#64748b" font-family="system-ui,sans-serif" font-size="12">
-    Apache-2.0 Clean-Room Release · 天青色 (QingBlue · @qingblue-ai) · https://qing.blue/models/qb-spatial-pipe/
+    Apache-2.0 Clean-Room Release · QingBlue (@qingblue-ai) · https://qing.blue/models/qb-spatial-pipe/
   </text>
 </svg>

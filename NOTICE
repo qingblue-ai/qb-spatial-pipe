@@ -1,6 +1,6 @@
 Apache-2.0 Clean-Room Attribution Notice
 qb-spatial-pipe — QingBlue Spatial-IR v1.0 Microkernel & Zero-GPU 4-View SSAO Rasterizer
-Copyright 2026 天青色 (QingBlue · qingblue-ai · https://qing.blue)
+Copyright 2026 QingBlue (qingblue-ai · https://qing.blue)
 
 This product is clean-room authored from scratch under the Apache License, Version 2.0,
 with zero external crate dependencies (pure Rust `std` only).

@@ -1,6 +1,7 @@
 {
   "framework": "rust",
   "task": "spatial-ir-geometry-and-rasterizer",
-  "version": "1.0.0",
+  "version": "1.3.0",
+  "grammar_spec_version": "1.0",
   "license": "Apache-2.0"
 }

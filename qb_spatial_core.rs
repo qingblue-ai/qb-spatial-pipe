@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Copyright 2026 QingBlue (天青色 / qingblue-ai) & Xiaojun OS.
+// Copyright 2026 QingBlue (qingblue-ai).
 //
 // qb_spatial_core.rs — Zero-dependency pure-Rust (<1 MB) geometric verification,
 // volumetric collision linter, and zero-GPU 4-view branchless SSAO-lite + silhouette
